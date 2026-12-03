@@ -19,17 +19,17 @@ I'm a **Principal Software Engineer** at Microsoft, where I lead AI infrastructu
 #### 💾 Upstream Kubernetes Storage Drivers
 | Project | Role | Stars |
 |---------|------|-------|
-| [NFS CSI Driver](https://github.com/kubernetes-csi/csi-driver-nfs) | Owner | ![Stars](https://img.shields.io/github/stars/kubernetes-csi/csi-driver-nfs?style=flat-square&label=) |
-| [Local Static Provisioner](https://github.com/kubernetes-sigs/sig-storage-local-static-provisioner) | Owner | ![Stars](https://img.shields.io/github/stars/kubernetes-sigs/sig-storage-local-static-provisioner?style=flat-square&label=) |
-| [SMB CSI Driver](https://github.com/kubernetes-csi/csi-driver-smb) | Owner | ![Stars](https://img.shields.io/github/stars/kubernetes-csi/csi-driver-smb?style=flat-square&label=) |
+| [https://github.com/kubernetes-csi/csi-driver-nfs](https://github.com/kubernetes-csi/csi-driver-nfs) | Owner | ![Stars](https://img.shields.io/github/stars/kubernetes-csi/csi-driver-nfs?style=flat-square&label=) |
+| [https://github.com/kubernetes-sigs/sig-storage-local-static-provisioner](https://github.com/kubernetes-sigs/sig-storage-local-static-provisioner) | Owner | ![Stars](https://img.shields.io/github/stars/kubernetes-sigs/sig-storage-local-static-provisioner?style=flat-square&label=) |
+| [https://github.com/kubernetes-csi/csi-driver-smb](https://github.com/kubernetes-csi/csi-driver-smb) | Owner | ![Stars](https://img.shields.io/github/stars/kubernetes-csi/csi-driver-smb?style=flat-square&label=) |
 
 #### ☁️ Azure CSI Drivers and Cloud Provider
 | Project | Role |
 |---------|------|
-| [Azure Disk CSI Driver](https://github.com/kubernetes-sigs/azuredisk-csi-driver) | Owner |
-| [Azure File CSI Driver](https://github.com/kubernetes-sigs/azurefile-csi-driver) | Owner |
-| [Azure Blob CSI Driver](https://github.com/kubernetes-sigs/blob-csi-driver) | Owner |
-| [Azure Cloud Provider](https://github.com/kubernetes-sigs/cloud-provider-azure) | Owner |
+| [https://github.com/kubernetes-sigs/azuredisk-csi-driver](https://github.com/kubernetes-sigs/azuredisk-csi-driver) | Owner |
+| [https://github.com/kubernetes-sigs/azurefile-csi-driver](https://github.com/kubernetes-sigs/azurefile-csi-driver) | Owner |
+| [https://github.com/kubernetes-sigs/blob-csi-driver](https://github.com/kubernetes-sigs/blob-csi-driver) | Owner |
+| [https://github.com/kubernetes-sigs/cloud-provider-azure](https://github.com/kubernetes-sigs/cloud-provider-azure) | Owner |
 
 ---
 
