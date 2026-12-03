@@ -2,9 +2,9 @@
 
 [![Microsoft](https://img.shields.io/badge/Microsoft-Principal%20SWE-0078D4?logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-Member-326CE5?logo=kubernetes&logoColor=white)](https://github.com/kubernetes/org/blob/main/config/kubernetes/org.yaml)
-[![CNCF](https://img.shields.io/badge/CNCF-Contributor%20Award%202022-326CE5?logo=cncf&logoColor=white)](https://www.kubernetes.dev/community/awards/2022/#storage)
+[![Kubernetes Contributor Award](https://img.shields.io/badge/Kubernetes-Contributor%20Award%202022-326CE5?logo=kubernetes&logoColor=white)](https://www.kubernetes.dev/community/awards/2022/#storage)
 
-**Principal Software Engineer** at Microsoft, leading AI infrastructure and storage in [Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks). Currently focusing on **building AI/LLM inference infrastructure on Kubernetes**. Maintainer of multiple CNCF projects including [KAITO](https://github.com/kaito-project/kaito), [NFS](https://github.com/kubernetes-csi/csi-driver-nfs)/[SMB](https://github.com/kubernetes-csi/csi-driver-smb) CSI drivers and Azure CSI drivers ([Disk](https://github.com/kubernetes-sigs/azuredisk-csi-driver), [File](https://github.com/kubernetes-sigs/azurefile-csi-driver), [Blob](https://github.com/kubernetes-sigs/blob-csi-driver)).
+I'm a **Principal Software Engineer** at Microsoft, where I lead AI infrastructure and storage initiatives for [Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/what-is-aks). My current focus is **making LLM inference scalable and efficient on Kubernetes**. I also maintain [KAITO](https://github.com/kaito-project/kaito) and several Kubernetes CSI drivers, including [NFS](https://github.com/kubernetes-csi/csi-driver-nfs), [SMB](https://github.com/kubernetes-csi/csi-driver-smb), [Azure Disk](https://github.com/kubernetes-sigs/azuredisk-csi-driver), [Azure File](https://github.com/kubernetes-sigs/azurefile-csi-driver), and [Azure Blob](https://github.com/kubernetes-sigs/blob-csi-driver).
 
 ---
 
@@ -13,8 +13,8 @@
 #### 🤖 AI / LLM Inference on Kubernetes
 | Project | Role | Description |
 |---------|------|-------------|
-| [KAITO()](https://github.com/kaito-project/kaito) | Maintainer | Kubernetes AI Toolchain Operator: Automates LLM inference, fine-tuning & RAG deployment on Kubernetes with managed GPU provisioning — covers similar inference scenarios to [Nvidia Dynamo](https://github.com/ai-dynamo/dynamo) and [llm-d](https://github.com/llm-d/llm-d) but as a Kubernetes-native operator |
-| [KEDA-KAITO Scaler](https://github.com/kaito-project/keda-kaito-scaler) | Maintainer | KEDA external scaler that autoscales KAITO inference workloads based on pending request metrics |
+| [KAITO](https://github.com/kaito-project/kaito) | Maintainer | Kubernetes AI Toolchain Operator for LLM inference, fine-tuning, and RAG deployment, with GPU provisioning and workload orchestration. |
+| [KEDA-KAITO Scaler](https://github.com/kaito-project/keda-kaito-scaler) | Maintainer | KEDA external scaler for KAITO inference workloads using configurable inference metrics, without requiring Prometheus. |
 
 #### 💾 Upstream Kubernetes Storage Drivers
 | Project | Role | Stars |
@@ -23,7 +23,7 @@
 | [https://github.com/kubernetes-sigs/sig-storage-local-static-provisioner](https://github.com/kubernetes-sigs/sig-storage-local-static-provisioner) | Owner | ![Stars](https://img.shields.io/github/stars/kubernetes-sigs/sig-storage-local-static-provisioner?style=flat-square&label=) |
 | [https://github.com/kubernetes-csi/csi-driver-smb](https://github.com/kubernetes-csi/csi-driver-smb) | Owner | ![Stars](https://img.shields.io/github/stars/kubernetes-csi/csi-driver-smb?style=flat-square&label=) |
 
-#### ☁️ Azure CSI drivers and Cloud Provider
+#### ☁️ Azure CSI Drivers and Cloud Provider
 | Project | Role |
 |---------|------|
 | [https://github.com/kubernetes-sigs/azuredisk-csi-driver](https://github.com/kubernetes-sigs/azuredisk-csi-driver) | Owner |
